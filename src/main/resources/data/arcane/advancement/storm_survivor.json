@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "arcane:arcane_crystal"
+    },
+    "title": {
+      "translate": "advancement.arcane.storm_survivor.title"
+    },
+    "description": {
+      "translate": "advancement.arcane.storm_survivor.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "arcane:storm_first",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

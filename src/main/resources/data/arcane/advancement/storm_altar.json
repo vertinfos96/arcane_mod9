@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "arcane:storm_altar"
+    },
+    "title": {
+      "translate": "advancement.arcane.storm_altar.title"
+    },
+    "description": {
+      "translate": "advancement.arcane.storm_altar.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "arcane:archmage_slayer",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "arcane:warden_heart",
+    "minecraft:netherite_helmet",
+    "arcane:arcane_crystal",
+    "arcane:arcane_crystal",
+    "arcane:arcane_crystal"
+  ],
+  "result": {
+    "id": "minecraft:netherite_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "arcane:guardian_helm",
+      "minecraft:custom_name": {
+        "translate": "item.arcane.guardian_helm",
+        "italic": false
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.arcane.guardian.lore1",
+          "italic": false,
+          "color": "aqua"
+        },
+        {
+          "translate": "item.arcane.guardian.lore2",
+          "italic": false,
+          "color": "aqua"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

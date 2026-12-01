@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "arcane:bestiary"
+    },
+    "title": {
+      "translate": "advancement.arcane.bestiary_open.title"
+    },
+    "description": {
+      "translate": "advancement.arcane.bestiary_open.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "arcane:root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

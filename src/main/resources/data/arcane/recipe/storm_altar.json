@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LNL",
+    "COC",
+    "OOO"
+  ],
+  "key": {
+    "L": "minecraft:lightning_rod",
+    "N": "minecraft:nether_star",
+    "C": "arcane:arcane_crystal",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "arcane:storm_altar",
+    "count": 1
+  }
+}

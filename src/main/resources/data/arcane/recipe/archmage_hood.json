@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "arcane:archmage_heart",
+    "minecraft:leather_helmet",
+    "minecraft:blue_dye",
+    "arcane:arcane_crystal",
+    "arcane:arcane_crystal"
+  ],
+  "result": {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "arcane:archmage_hood",
+      "minecraft:custom_name": {
+        "translate": "item.arcane.archmage_hood",
+        "italic": false
+      },
+      "minecraft:dyed_color": {
+        "rgb": 2767016,
+        "show_in_tooltip": false
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.arcane.archmage_set.lore1",
+          "italic": false,
+          "color": "aqua"
+        },
+        {
+          "translate": "item.arcane.archmage_set.lore2",
+          "italic": false,
+          "color": "aqua"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

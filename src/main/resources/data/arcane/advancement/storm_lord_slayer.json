@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "arcane:storm_core"
+    },
+    "title": {
+      "translate": "advancement.arcane.storm_lord_slayer.title"
+    },
+    "description": {
+      "translate": "advancement.arcane.storm_lord_slayer.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "arcane:storm_altar",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "arcane:archmage_heart",
+    "minecraft:bow",
+    "arcane:arcane_crystal",
+    "arcane:arcane_crystal",
+    "arcane:arcane_crystal",
+    "arcane:arcane_crystal"
+  ],
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "arcane:arcane_bow",
+      "minecraft:custom_name": {
+        "translate": "item.arcane.storm_bow",
+        "italic": false
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.arcane.storm_bow.lore",
+          "italic": false,
+          "color": "aqua"
+        }
+      ],
+      "minecraft:enchantments": {
+        "levels": {
+          "minecraft:power": 5,
+          "minecraft:infinity": 1,
+          "minecraft:unbreaking": 3
+        },
+        "show_in_tooltip": true
+      }
+    }
+  }
+}

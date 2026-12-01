@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "arcane:archmage_heart",
+    "minecraft:leather_helmet",
+    "minecraft:green_dye",
+    "arcane:arcane_crystal",
+    "arcane:arcane_crystal"
+  ],
+  "result": {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "arcane:hunter_hood",
+      "minecraft:custom_name": {
+        "translate": "item.arcane.hunter_hood",
+        "italic": false
+      },
+      "minecraft:dyed_color": {
+        "rgb": 4028986,
+        "show_in_tooltip": false
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.arcane.hunter.lore1",
+          "italic": false,
+          "color": "aqua"
+        },
+        {
+          "translate": "item.arcane.hunter.lore2",
+          "italic": false,
+          "color": "aqua"
+        }
+      ],
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

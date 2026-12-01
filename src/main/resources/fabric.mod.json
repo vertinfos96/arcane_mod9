@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "arcane",
+  "version": "${version}",
+  "name": "Arcane Staff",
+  "description": "Волшебный посох, три класса (маг, мечник, лучник) с древом навыков, мобы, боссы (Страж, Архимаг, Повелитель Бури), Арканная буря с метелью, алтари в мире и Хранитель-торговец.",
+  "authors": [
+    "Student"
+  ],
+  "license": "MIT",
+  "icon": "assets/arcane/textures/item/arcane_staff.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "arcane.ArcaneMod"
+    ],
+    "client": [
+      "arcane.client.ArcaneClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "arcane.mixins.json"
+  ]
+}

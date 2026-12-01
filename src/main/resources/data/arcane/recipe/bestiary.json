@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "arcane:arcane_crystal",
+    "arcane:arcane_crystal"
+  ],
+  "result": {
+    "id": "arcane:bestiary",
+    "count": 1
+  }
+}
